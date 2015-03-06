@@ -7,7 +7,7 @@ Welcome to the documentation for VoxelSniper version 7. VoxelSniper is an extrem
 1 [What's new?](#whatsnew)<br>
 2 [Getting started](#getstarted)<br>
 3 [Alright I've got it set up, now what?](#whatsnext)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;3.1 [Guided Tutorials](#tutorials)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3.1 [Guided Tutorials](#tutorial)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;3.2 [Quick Reference](#quick)<br>
 4 [Further Reading](#further)
 
