@@ -47,10 +47,10 @@ Setting up VoxelSniper in Bukkit, Forge, or Sponge is extremely simple.
 # <a name="whatsnext"></a>3. Alright I've got it set up, now what?
 Now that you're all set up you're going to need to learn how to use the tool. To aid with this there are two paths that you can take. For people looking for a more guided path there are a series of tutorials that you can follow to guide you through all the basics. For the people who want to cut to the chase, maybe you're already familiar with a past version of VoxelSniper there is a simple Brush Documentation page with all the details in short notes.
 
-## <a name="tutorial"></a>Guided Tutorials
+### <a name="tutorial"></a>Guided Tutorials
 
-## <a name="quick"></a>Quick Notes
-The quick notes can be found [here](notes), and if you get stuck you can always go and look at some of the tutorials to get you back moving in no time.
+### <a name="quick"></a>Quick Notes
+The quick notes can be found [here](Quick-Reference), and if you get stuck you can always go and look at some of the tutorials to get you back moving in no time.
 
 ***
 # <a name="further"></a>Further Reading
