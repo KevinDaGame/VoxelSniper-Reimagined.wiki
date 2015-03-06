@@ -13,7 +13,7 @@ Welcome to the documentation for VoxelSniper version 7. VoxelSniper is an extrem
 
 ***
 # <a name="whatsnew"></a>1. What's new?
-With VoxelSniper Version 7 came a major re-write and a whole host of new features, many of which may not be immediately apparent. While we'll go into these features later on but here is a quick list to wet your appetite.
+With VoxelSniper Version 7 came a total re-write and a whole host of new features, many of which may not be immediately apparent. While we'll go into these features later on but here is a quick list to wet your appetite.
 
 - New Brushes! And expansions to old brushes!
 - Buffered changes which get applied over a period of time, no more massive lag!
