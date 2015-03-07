@@ -5,6 +5,14 @@ This page is intended as a quick reference which you can refer to while using th
 1. [Commands](#commands)<br>
 &nbsp;1.1 [Alias command](#command-alias)<br>
 &nbsp;1.2 [Brush command](#command-brush)<br>
+&nbsp;1.3 [VoxelHelp command](#command-help)<br>
+&nbsp;1.4 [Material command](#command-mat)<br>
+&nbsp;1.5 [Material Mask command](#command-mask)<br>
+&nbsp;1.6 [Undo command](#command-undo)<br>
+&nbsp;1.7 [Undo Other command](#command-undoother)<br>
+&nbsp;1.8 [Redo command](#command-redo)<br>
+&nbsp;1.9 [Redo Other command](#command-redoother)<br>
+&nbsp;1.10 [Reset command](#command-reset)<br>
 &nbsp;1.11 [VoxelSniper command](#command-vs)<br>
 2. [Brushes](#brushes)<br>
 
@@ -26,11 +34,69 @@ Material aliases are applied to all of the material commands and may be used to 
 ### <a name="command-brush"></a>1.2 Brush command
 *Aliases:* `b`<br>
 *Permissions:* `voxelsniper.command.brush`<br>
-*Usage:* `/brush [brush <{args}>...]`<br>
+*Usage:* `/brush [brush <{args}>...]` or `/b #` to set your brush size<br>
 
-The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`. 
+The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`.
 
->To see valid brush parts and their arguments please see the [Brush documentation](#brushes) farther down this page.
+Before we get into a description of how to define a brush we should first mention a secondary function of this command which is the usage pattern of `/b #` which sets your brush size to the specified value.
+
+>A key difference to how this command has worked in the past versions is that this value **may now be a floating point value**, for example you can now set your brush size to `/b 5.5` which would look the same as having a brush size of 5 and the true circle mode set in the old version of VoxelSniper.
+
+Now into how to specify your brush, your selected brush is made up of a series of brush parts. Each part forms a discrete function and are generally divided into four categories. Shapes, masks, effects, and miscellaneous parts. Shapes define a region within the world to be acted on by other parts. Masks modify the region defined by a shape. Effects apply some function to the region. Anything else which performs an extraneous action falls into the miscellaneous category.
+
+The brush parts defined with this command are chained together sequentially and executed in order. Although it should be noted that the output of a brush part is not limited to being the input of next next part but rather exists in a shared space which all subsequent parts have access to.
+
+ Some examples:
+
+`/b ball material`: This brush is made up of two parts, the ball brush part which is a shape and the material brush part which is an effect. Neither of the brush parts has any arguments passed to them. When executed the ball shape will be called first and will define a spherical shape around your targeted point with a radius set by your brush size. Next this region will be taken by the material brush part and acted on which will have the effect of setting every point in the region to your primary material.
+
+`/b ball biome {jungle}`: This brush is similar to the previous example except that here the second brush part is the biome brush part which sets every point in the region to a specified biome. The biome brush part takes an argument which is passed to it by placing it within curly braces immediately after the biome brush part.
+>Since the biome brush part only has one argument it can be specified without its key present, if a brush part has more than one argument then they must be specified with their keys in the following format `brushPart {key1=value1 key2=value2}`.
+
+<br>
+***To see a complete listing of valid brush parts and their arguments please see the [Brush documentation](#brushes) farther down this page.**
+
+### <a name="command-help"></a>1.3 VoxelHelp command
+*Aliases:* vhelp<br>
+*Permissions:* `voxelsniper.command.help`
+*Usage:* `/voxelhelp [brush part]`
+
+This command provides in-game help information on the various brush parts. To use it simply specify the brush part name that you would like more information on. For example, `/voxelhelp ball` would give more information on the ball brush part.
+
+### <a name="command-mat"></a>1.4 Material command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-mask"></a>1.5 Materialmask command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-undo"></a>1.6 Undo command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-undoother"></a>1.7 Undo other command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-redo"></a>1.8 Redo command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-redoother"></a>1.9 Redo other command
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
+
+### <a name="command-reset"></a>1.10 Resetcommand
+*Aliases:* vs<br>
+*Permissions:* `voxelsniper.command.vs`
+*Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-vs"></a>1.11 VoxelSniper command
 *Aliases:* vs<br>
