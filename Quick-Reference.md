@@ -2,10 +2,8 @@ This page is intended as a quick reference which you can refer to while using th
 
 ### Table of Contents
 
-1. [Commands](#commands)<br>
-&nbsp;1.1 [Alias command](#command-alias)<br>
-&nbsp;1.2 [Brush command](#command-brush)<br>
-&nbsp;1.11 [VoxelSniper command](#command-vs)<br>
+1. [Commands](#commands)
+&nbsp;1.1 [VoxelSniper command](#command-vs)
 2. [Brushes](#brushes)
 
 ***
@@ -30,7 +28,7 @@ Material aliases are applied to all of the material commands and may be used to 
 
 The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`. 
 
->To see valid brush parts and their arguments please see the [Brush docuementation](#brushes) farther down this page.
+>To see valid brush parts and their arguments please see the [Brush documentation](#brushes) farther down this page.
 
 ### <a name="command-vs"></a>1.11 VoxelSniper command
 *Aliases:* vs<br>
