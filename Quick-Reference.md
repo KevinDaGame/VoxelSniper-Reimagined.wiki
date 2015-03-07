@@ -2,10 +2,10 @@ This page is intended as a quick reference which you can refer to while using th
 
 ### Table of Contents
 
-1. [Commands](#commands)
-&nbsp;1.1 [Alias command](#command-alias)
-&nbsp;1.2 [Brush command](#command-brush)
-&nbsp;1.11 [VoxelSniper command](#command-vs)
+1. [Commands](#commands)<br>
+&nbsp;1.1 [Alias command](#command-alias)<br>
+&nbsp;1.2 [Brush command](#command-brush)<br>
+&nbsp;1.11 [VoxelSniper command](#command-vs)<br>
 2. [Brushes](#brushes)
 
 ***
