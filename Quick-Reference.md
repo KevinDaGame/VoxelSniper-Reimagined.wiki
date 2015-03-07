@@ -3,15 +3,17 @@ This page is intended as a quick reference which you can refer to while using th
 ### Table of Contents
 
 1. [Commands](#commands)
-&nbsp;1.1 [VoxelSniper command](#command-vs)
+&nbsp;1.1 [Alias command](#command-alias)
+&nbsp;1.2 [Brush command](#command-brush)
+&nbsp;1.11 [VoxelSniper command](#command-vs)
 2. [Brushes](#brushes)
 
 ***
 ## <a name="commands"></a>1. Commands
 
 ### <a name="command-alias"></a>1.1 Alias command
-*Permissions:* `voxelsniper.command.alias`
-*Usage:* `/alias [target] <-g> alias=value`
+*Permissions:* `voxelsniper.command.alias`<br>
+*Usage:* `/alias [target] <-g> alias=value`<br>
 
 The alias command is used to define aliases which are then used by many of the other commands in order to increase your efficiency and provide quick access to more complicated functions. The `[target]` is one of several alias targets which are detailed below. The optional -g flag specifies whether this alias is global, in other words if this alias should be available to all users. Setting the -g flag requires the extra permission node `voxelsniper.command.alias.global`.
 
@@ -22,9 +24,9 @@ Brush aliases are applied to the brush command and can be used to alias a string
 Material aliases are applied to all of the material commands and may be used to provide shorthand or alternate names for materials which, lets be honest, are sometimes horrible named by default.
 
 ### <a name="command-brush"></a>1.2 Brush command
-*Aliases:* `b`
-*Permissions:* `voxelsniper.command.brush`
-*Usage:* `/brush [brush <{args}>...]`
+*Aliases:* `b`<br>
+*Permissions:* `voxelsniper.command.brush`<br>
+*Usage:* `/brush [brush <{args}>...]`<br>
 
 The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`. 
 
