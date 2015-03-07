@@ -58,44 +58,44 @@ The brush parts defined with this command are chained together sequentially and 
 
 ### <a name="command-help"></a>1.3 VoxelHelp command
 *Aliases:* vhelp<br>
-*Permissions:* `voxelsniper.command.help`
+*Permissions:* `voxelsniper.command.help`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 This command provides in-game help information on the various brush parts. To use it simply specify the brush part name that you would like more information on. For example, `/voxelhelp ball` would give more information on the ball brush part.
 
 ### <a name="command-mat"></a>1.4 Material command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-mask"></a>1.5 Materialmask command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-undo"></a>1.6 Undo command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-undoother"></a>1.7 Undo other command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-redo"></a>1.8 Redo command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-redoother"></a>1.9 Redo other command
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-reset"></a>1.10 Resetcommand
 *Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`
+*Permissions:* `voxelsniper.command.vs`<br>
 *Usage:* `/voxelhelp [brush part]`
 
 ### <a name="command-vs"></a>1.11 VoxelSniper command
