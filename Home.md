@@ -19,7 +19,7 @@ With VoxelSniper Version 7 came a total re-write and a whole host of new feature
 - Buffered changes which get applied over a period of time, no more massive lag!
 - [Minecraft Forge](http://www.minecraftforge.net/) support (both single and multiplayer)
 - [Sponge](https://spongepowered.org/) support!
-- A redo command!
+- A [redo command](Quick-Reference#command-redo)!
 - An alias system, no more typing in massive brush names, just create personalized aliases for everything!
 - Expansion support, want to hook another plugin into VoxelSniper? Well now you can!
 - Better configuration!
