@@ -19,9 +19,11 @@ This page is intended as a quick reference which you can refer to while using th
 ***
 ## <a name="commands"></a>1. Commands
 
+A note on syntax of the usage strings, angle brackets (eg. `<foo>`) denote required arguments and square brackets (eg. `[bar]`) denote optional arguments. 
+
 ### <a name="command-alias"></a>1.1 Alias command
 *Permissions:* `voxelsniper.command.alias`<br>
-*Usage:* `/alias [target] <-g> alias=value`<br>
+*Usage:* `/alias <target> [-g] <alias>=<value>`<br>
 
 The alias command is used to define aliases which are then used by many of the other commands in order to increase your efficiency and provide quick access to more complicated functions. The `[target]` is one of several alias targets which are detailed below. The optional -g flag specifies whether this alias is global, in other words if this alias should be available to all users. Setting the -g flag requires the extra permission node `voxelsniper.command.alias.global`.
 
@@ -34,7 +36,7 @@ Material aliases are applied to all of the material commands and may be used to 
 ### <a name="command-brush"></a>1.2 Brush command
 *Aliases:* `b`<br>
 *Permissions:* `voxelsniper.command.brush`<br>
-*Usage:* `/brush [brush <{args}>...]` or `/b #` to set your brush size<br>
+*Usage:* `/brush <brush [{args}]...>` or `/b #` to set your brush size
 
 The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`.
 
@@ -59,44 +61,63 @@ The brush parts defined with this command are chained together sequentially and 
 ### <a name="command-help"></a>1.3 VoxelHelp command
 *Aliases:* vhelp<br>
 *Permissions:* `voxelsniper.command.help`<br>
-*Usage:* `/voxelhelp [brush part]`
+*Usage:* `/voxelhelp <brush part>`
 
 This command provides in-game help information on the various brush parts. To use it simply specify the brush part name that you would like more information on. For example, `/voxelhelp ball` would give more information on the ball brush part.
 
 ### <a name="command-mat"></a>1.4 Material command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+*Aliases:* v<br>
+*Permissions:* `voxelsniper.command.material`<br>
+*Usage:* `/material <material>`
 
-### <a name="command-mask"></a>1.5 Materialmask command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+This command sets your primary material. Material aliases are applied to the material argument.
+
+### <a name="command-mask"></a>1.5 MaskMaterial command
+*Aliases:* vr<br>
+*Permissions:* `voxelsniper.command.materialmask`<br>
+*Usage:* `/maskmaterial <material>`
+
+This command sets your secondary material (also known as your replace material). Material aliases are applied to the material argument.
 
 ### <a name="command-undo"></a>1.6 Undo command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+*Aliases:* u<br>
+*Permissions:* `voxelsniper.command.undo`<br>
+*Usage:* `/undo [n]`
 
-### <a name="command-undoother"></a>1.7 Undo other command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+This command will undo one or more of your recent changes. If the *n* argument is specified then n changes are undone, otherwise a single change is undone. By default 30 recent changes are stored per user, although this is modifiable with configuration.
+
+>If the server is restarted then all player undo queues are cleared.
+
+### <a name="command-undoother"></a>1.7 UndoOther command
+*Aliases:* uu<br>
+*Permissions:* `voxelsniper.command.undoother`<br>
+*Usage:* `/undoother <name> [n]`
+
+This command undoes one or more changes from *another player's* undo queue. If the *n* argument is specified then n changes are undone, otherwise a single change is undone. By default 30 recent changes are stored per user, although this is modifiable with configuration.
+
+>This command will still function if the player is offline. However, like the standard undo command all players undo queues are cleared on server restart.
+
+<span>
+> At this time this command does not attempt to match partial names. Will change soon.
 
 ### <a name="command-redo"></a>1.8 Redo command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+*Permissions:* `voxelsniper.command.redo`<br>
+*Usage:* `/redo [n]`
 
-### <a name="command-redoother"></a>1.9 Redo other command
-*Aliases:* vs<br>
-*Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+This command will redo one or more previously undone changes. The same limitations of the undo command still apply.
 
-### <a name="command-reset"></a>1.10 Resetcommand
-*Aliases:* vs<br>
+### <a name="command-redoother"></a>1.9 RedoOther command
 *Permissions:* `voxelsniper.command.vs`<br>
-*Usage:* `/voxelhelp [brush part]`
+*Usage:* `/redoother <name> [n]`
+
+Similar to the UndoOther command this command will redo the specified player's last n (or 1 if n is not specified) undone changes.
+
+### <a name="command-reset"></a>1.10 VoxelReset command
+*Aliases:* d<br>
+*Permissions:* `voxelsniper.command.reset`<br>
+*Usage:* `/voxelreset`
+
+Resets all of your settings to the default values. Some things modified are your personal brush settings, your current brush, and your material settings. Things such as stored aliases are not reset.
 
 ### <a name="command-vs"></a>1.11 VoxelSniper command
 *Aliases:* vs<br>
