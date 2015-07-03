@@ -34,9 +34,9 @@ Material aliases are applied to all of the material commands and may be used to 
 ### <a name="command-brush"></a>1.2 Brush command
 *Aliases:* `b`<br>
 *Permissions:* `voxelsniper.command.brush`<br>
-*Usage:* `/brush <brush [{args}]...>` or `/b #` to set your brush size
+*Usage:* `/brush <brush...>` or `/b #` to set your brush size
 
-The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments. Arguments are applied per-brush part and must be enclosed within curly braces, for example: `{key1=value1 key2=value2}`.
+The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments.
 
 Before we get into a description of how to define a brush we should first mention a secondary function of this command which is the usage pattern of `/b #` which sets your brush size to the specified value.
 
@@ -52,9 +52,6 @@ The brush parts defined with this command are chained together sequentially and 
 
 `/b ball biome {jungle}`: This brush is similar to the previous example except that here the second brush part is the biome brush part which sets every point in the region to a specified biome. The biome brush part takes an argument which is passed to it by placing it within curly braces immediately after the biome brush part.
 >Since the biome brush part only has one argument it can be specified without its key present, if a brush part has more than one argument then they must be specified with their keys in the following format `brushPart {key1=value1 key2=value2}`.
-
-<br>
-***To see a complete listing of valid brush parts and their arguments please see the [Brush documentation](#brushes) farther down this page.**
 
 ### <a name="command-help"></a>1.3 VoxelHelp command
 *Aliases:* vhelp<br>
