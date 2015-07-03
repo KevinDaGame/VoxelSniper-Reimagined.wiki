@@ -21,9 +21,8 @@ With VoxelSniper Version 7 came a total re-write and a whole host of new feature
 - [Sponge](https://spongepowered.org/) support!
 - A [redo command](Quick-Reference#command-redo)!
 - An alias system, no more typing in massive brush names, just create personalized aliases for everything!
-- Expansion support, want to hook another plugin into VoxelSniper? Well now you can!
+- Expansion support, want to hook another plugin directly into VoxelSniper?
 - Better configuration!
-- Brushes are acyclic directed graphs of functional nodes! This probably means nothing to you but it is by far one of the most important and massive changes and will be explained in depth later on.
 
 Hopefully that's enough to get you interested, now lets get started!
 
@@ -34,7 +33,7 @@ Setting up VoxelSniper in Bukkit, Forge, or Sponge is extremely simple.
 
 1 . First you're going to want to download the latest release build from [the Releases page](https://github.com/TVPT/VoxelGunsmith/releases).
 
->At this time there are no promoted releases.
+>Note: At this time there are no promoted releases.
 
 ### For Bukkit
 2 . In the same directory as your server jar locate the `plugins` directory and place your newly downloaded VoxelSniper jar inside. 
