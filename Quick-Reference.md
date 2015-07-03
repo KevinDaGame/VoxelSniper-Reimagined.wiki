@@ -118,3 +118,39 @@ This debug commands executes a variety of tests in-game to test that the system 
 
 ***
 ## <a name="brushes"></a>2. Brushes
+This is a quick overview of available brushes, and their parameters. Unless specified all actions listed are triggered with your primary tool (right click with an arrow by default), a secondary action is sometimes mentioned which is triggered with your secondary tool (right click with gunpowder by default). If no secondary action is specified then the action of using your secondary tool will cause the target block to be changed to one block before your usual target block.
+
+Planned but not yet implemented brushes are marked with *(Not-Yet-Implemented)* and will have no information on parameters.
+
+### <a name="brushes-shape"></a>2.1 Shape Brushes
+
+This category of brushes includes brushes which defile a region of the world to be acted on by subsequent brushes.
+
+Available shape brushes are:
+- `ball` - A sphere with a radius defined by your brush size.
+- `voxel` - A cube with a side length of twice your brush size plus one.
+- `disc` - A cylinder with a radius defined by your brush size and a height of one.
+<br>&emsp;&emsp;Parameters: `face` (boolean) - if the disc should align it self to your targeted face.
+- `snipe` - A single block selection
+- `cylinder` - A cylinder with a radius defined by your brush size and a height defined by a parameter.
+<br>&emsp;&emsp;Parameters: `face`(boolean) - If the cylinder should align itself to your targeted face.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `height` (number) - The height of the cylinder.
+- `ellipse` - An elliptical cylinder with radius and height defined by parameters.
+<br>&emsp;&emsp;Parameters: `face`(boolean) - If the ellipse should align itself to your targeted face.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `height` (number) - The height of the cylinder.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `rx` (number) - The radius of the x axis.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `ry` (number) - The radius of the y axis.
+- `ellipsoid` - A three-dimensional ellipsoid with radii definde by parameters.
+<br>&emsp;&emsp;Parameters:&emsp; `rx` (number) - The radius of the x axis.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `ry` (number) - The radius of the y axis.
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `rz` (number) - The radius of the z axis.
+- `voxeldisc` - Similar to the disc but defined by a square with a side length of `2*size+1`.
+<br>&emsp;&emsp;Parameters: `face`(boolean) - If the voxeldisc should align itself to your targeted face.
+- `dome` - A hollow half sphere. *(Not-Yet-Implemented)*
+- `line` - The secondary action selects the first point, each primary action after defines a line between the first point and the target of your primary action. *(Not-Yet-Implemented)*
+- `spline` - Defines a curved line through your selected points with a variety of options. *(Not-Yet-Implemented)*
+- `ring` - Defines a flat ring shape with a radius defined by your brush size and an inner radius from a parameter. *(Not-Yet-Implemented)*
+- `torus` - A doughnut shape. *(Not-Yet-Implemented)*
+- `three-point circle` - Allows defining a 2-d area by selecting three points, the circles edge will pass through each of these points. *(Not-Yet-Implemented)*
+- `triangle` - Allows selecting three points which define the corners of a triangle. *(Not-Yet-Implemented)*
+- `custom` - Allows creating fully custom shapes by selecting a region, all blocks of your selected material within this region will define your custom brush shape. *(Not-Yet-Implemented)*
