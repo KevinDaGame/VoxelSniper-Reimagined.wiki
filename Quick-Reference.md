@@ -15,6 +15,11 @@ This page is intended as a quick reference which you can refer to while using th
 &nbsp;1.10 [Reset command](#command-reset)<br>
 &nbsp;1.11 [VoxelSniper command](#command-vs)<br>
 2. [Brushes](#brushes)<br>
+&nbsp;2.1 [Shape brushes](#brushes-shape)<br>
+&nbsp;2.2 [Mask brushes](#brushes-mask)<br>
+&nbsp;2.3 [Effect brushes](#brushes-effect)<br>
+&nbsp;2.4 [Misc brushes](#brushes-misc)<br>
+&nbsp;2.5 [Planned brushes](#brushes-planned)<br>
 
 ***
 ## <a name="commands"></a>1. Commands
@@ -102,29 +107,39 @@ Resets all of your settings to the default values. Some things modified are your
 
 This command is designed for getting and setting runtime information and various debug options. It's functions are split between a number of sub-commands. The subcommands are accessed by `/voxelsniper [subcommand] <args>`.
 
-**version**<br>
-*Usage:* `/voxelsniper version`<br>
-Displays information on the currently version of voxelsniper which is loaded.
+**brushes**<br>
+*Usage:* `/voxelsniper brushes`<br>
+Displays a list of all currently available brushes.
 
 **range**<br>
 *Usage:* `/voxelsniper range #`<br>
 This subcommand sets the maximum range of a snipe. For example, if your range is set to 5 even if you are aiming at a target 15 blocks away your selected brush will still execute 5 blocks away from you.
 
-**unittest**<br>
-*Usage:* `/voxelsniper unittest`<br>
-This debug commands executes a variety of tests in-game to test that the system is working correctly. This is very useful when you think you have encountered a bug within VoxelSniper and would like to validate its internal integrity.
-
->**WARNING: The unit test performed executes small brushes a short distance from your position and may be destructive. Do not execute this command near to anything you care about.**
-
 ***
 ## <a name="brushes"></a>2. Brushes
 This is a quick overview of available brushes, and their parameters. Unless specified all actions listed are triggered with your primary tool (right click with an arrow by default), a secondary action is sometimes mentioned which is triggered with your secondary tool (right click with gunpowder by default). If no secondary action is specified then the action of using your secondary tool will cause the target block to be changed to one block before your usual target block.
 
-Planned but not yet implemented brushes are marked with *(Not-Yet-Implemented)* and will have no information on parameters.
+How you select a brush is one of the main ways in which the new version of VoxelSniper differs from previous versions. No longer are you selecting just one brush. Your brush operation is now defined by chaining together multiple brush parts. The most common pattern is a shape followed by an effect, perhaps with a mask in the middle.
+
+Some examples:
+- `/b ball material`- a simple ball shape with a material applied.
+- `/b ball materialmask material`- the same as above with with a mask applied to only affect certain materials.
+- `/b ellipsoid splatter material`- An ellipsoid shape with a splatter mask applied and a material effect.
+- `/b disc random biome lightning` - A disc with a random mask and a biome effect. This will set a few random positions within the disc to your selected biome. Oh and lightning will strike where you click.
+
+You've probably noticed that there are no parameters in any of these examples. You are probably wondering how you will set the seed of your splatter mask or the biome of your biome effect. Parameters are now set with a secondary command, the /param command (or /p for the lazy).
+
+Parameter examples:
+- `/p splatter seed = 0.05`- Sets the seed percent of your splatter mask to 5%.
+- `/p biome biome = jungle`- Sets the biome placed by your biome effect to jungle.
+- `/p ellipsoid rx = 30` - Sets the x-axis radius of your ellipsoid to 30.
+
+This might seem like a lot of work, and we hear you, so we have plans for allowing specifying custom 'brush presets' which are similar to aliases but also include parameters so that you can set up common brushes for easier access.
 
 ### <a name="brushes-shape"></a>2.1 Shape Brushes
 
 This category of brushes includes brushes which defile a region of the world to be acted on by subsequent brushes.
+<br>![basic shapes](http://files.thevoxelbox.com/Plugins/VoxelSniper/Sniperbrushes.png)
 
 Available shape brushes are:
 - `ball` - A sphere with a radius defined by your brush size.
@@ -146,11 +161,75 @@ Available shape brushes are:
 <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `rz` (number) - The radius of the z axis.
 - `voxeldisc` - Similar to the disc but defined by a square with a side length of `2*size+1`.
 <br>&emsp;&emsp;Parameters: `face`(boolean) - If the voxeldisc should align itself to your targeted face.
-- `dome` - A hollow half sphere. *(Not-Yet-Implemented)*
-- `line` - The secondary action selects the first point, each primary action after defines a line between the first point and the target of your primary action. *(Not-Yet-Implemented)*
-- `spline` - Defines a curved line through your selected points with a variety of options. *(Not-Yet-Implemented)*
-- `ring` - Defines a flat ring shape with a radius defined by your brush size and an inner radius from a parameter. *(Not-Yet-Implemented)*
-- `torus` - A doughnut shape. *(Not-Yet-Implemented)*
-- `three-point circle` - Allows defining a 2-d area by selecting three points, the circles edge will pass through each of these points. *(Not-Yet-Implemented)*
-- `triangle` - Allows selecting three points which define the corners of a triangle. *(Not-Yet-Implemented)*
-- `custom` - Allows creating fully custom shapes by selecting a region, all blocks of your selected material within this region will define your custom brush shape. *(Not-Yet-Implemented)*
+- `set` - Lets you select two positions and creates a cuboid shape covering the region between your two points.
+
+### <a name="brushes-mask"></a>2.2 Mask Brushes
+
+This category of brushes includes brushes which modify the shape of the region you are selecting.
+
+Available mask brushes are:
+- `materialmask` - Removes all points in your selected shape where the material in the world at that point does not match your mask material (set with /vr)
+<br>![replace](http://files.thevoxelbox.com/Plugins/VoxelSniper/Voxelsniper-replace.png)
+- `flatten` - Flattens your shape into a 2d disc with each x,z position in the disc set only if there is a point set in the column for that position.
+-  `splatter` - This brush lets you create blocks in predictable shapes without outright geometric solids. If you've ever used something like photoshop, the idea is rather like turning down the density on a brush.
+<br>&emsp;&emsp;Parameters:&emsp; `seed` (number) - Determines how likely it is for the brush to generate a new cluster (or "seed") within the shape. It must be between 0 and 1 (1 being a 100% chance).
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `growth` (number) - Determines how likely it is for new voxels to be spawned adjacent to each seed. It must be between 0 and 1 (1 being a 100% chance).
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; `recursions` (integer) - Sets how many times the shape is passed over while applying growth, more recursions means more growth. Must be between 1 and 10.
+<br>![splatter](http://files.thevoxelbox.com/Plugins/VoxelSniper/Splatterdemo.jpg)
+- `random` - Removes blocks from your shape based on a random chance.
+<br>&emsp;&emsp;Parameters:&emsp; `rand` (number) - Determines how likely it is for a point to be removed from your shape. Must be between 0 and 1 (1 being a 100% chance).
+
+### <a name="brushes-effect"></a>2.3 Effect Brushes
+
+This category of brushes includes brushes which apply some effect to the region of the world defined by your shape.
+
+Available effect brushes are:
+- `material` - Sets each point of your shape to your selected material (specified with /v)
+- `biome` - Sets the biome of each column covered by your shape to a specified biome.
+<br>&emsp;&emsp;Parameters:&emsp; `biome` (number) - Specifies the biome to be placed down.
+- `blend` - Looks at the neighboring blocks of each block in the brush's area of effect to determine which material is the most common neighbor. If the brush can find a most common neighboring material for a given voxel (this excludes ties), that voxel is changed to better match the blocks around it.
+- `linearblend`- Similar to the blend brush but with an applied modifier when considering neighboring blocks so that blocks farther away have a lesser impact than those closer up.
+
+### <a name="brushes-misc"></a>2.4 Misc Brushes
+
+This category of brushes includes brushes don't fit into any other category.
+
+Available misc brushes are:
+- `lightning` - Strikes lighting at your target location.
+
+### <a name="brushes-planned"></a>2.5 Planned Brushes
+
+Here are some brushes that we currently have planned and should be available in due time.
+
+Shape brushes:
+- `dome` - Specifies a dome shape.
+- `line` - Specifies a line between two points.
+- `spline` - Specifies a curved like based on a variety of selected points.
+- `ring`- Specifies a 2d ring shape with an inner and outer radius.
+- `torus` - Specifies a 3d donut-like shape.
+- `custom` - Allows you to define a shape by selecting a region and a material, your shape becomes every position in the region with a block of your selected material.
+- `3-point circle` - Specifies a region by selecting three points and creating a 2d disc that passes its edge through each point.
+- `triangle` - Specifies a triangular region between three points.
+
+Mask brushes:
+- `blob` - Similar to the splatter brush but with a single central seed.
+- `checker` - Creates an alternating checker pattern across your shape.
+- `shell` - Removes all blocks from your shape which are not adjacent to a material (usually air, will probably use your mask material).
+- `fill-down`- Expands your shape downwards until it reaches a block with a material which is not your replace material.
+- `overlay` - Modifies your shape to include only the top-most blocks of the terrain within your shape.
+- `flood` - Performs a flooding operation from your target block through all adjacent blocks of the same material within your shape.
+- `rotateshape` - Rotates your shape by a given yaw, pitch, and roll. (rotates only the shape not any part of the world see the rotate effect for that)
+
+Effect Brushes:
+- `erode` - The old erosion brushes, cleaned up and expanded.
+- `heatray` - Everyone's favorite method of build destruction.
+- `rotate` - Rotates the region of the world within your shape by the given yaw, pitch, and roll.
+- `stencil` - Copy/paste regions of the world, can also rotate/flip. Can also be used with the stencil list brush.
+
+Misc brushes:
+- `entity` - Lets your spawn entities.
+- `entityremoval` - removes entities within your brush or within the chunks covered by your brush.
+- `tree` - Places a tree down at your target block.
+- `oceanator` - Inverts the terrain above y=64 to create oceans.
+- `jockey` - ride on top of a targeted entity.
+- `stencillist`- Lets you specify a set of stencils and chooses one randomly to place each time.
