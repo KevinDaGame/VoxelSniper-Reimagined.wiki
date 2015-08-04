@@ -36,7 +36,7 @@ Material aliases are applied to all of the material commands and may be used to 
 *Permissions:* `voxelsniper.command.brush`<br>
 *Usage:* `/brush <brush...>` or `/b #` to set your brush size
 
-The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications, where each specification is made up of a brush name and an optional set of arguments.
+The brush command is one of the central and most important commands in VoxelSniper. It allows you to set your currently selected brush. Its syntax is made up of a chain of brush part specifications.
 
 Before we get into a description of how to define a brush we should first mention a secondary function of this command which is the usage pattern of `/b #` which sets your brush size to the specified value.
 
@@ -49,9 +49,6 @@ The brush parts defined with this command are chained together sequentially and 
  Some examples:
 
 `/b ball material`: This brush is made up of two parts, the ball brush part which is a shape and the material brush part which is an effect. Neither of the brush parts has any arguments passed to them. When executed the ball shape will be called first and will define a spherical shape around your targeted point with a radius set by your brush size. Next this region will be taken by the material brush part and acted on which will have the effect of setting every point in the region to your primary material.
-
-`/b ball biome {jungle}`: This brush is similar to the previous example except that here the second brush part is the biome brush part which sets every point in the region to a specified biome. The biome brush part takes an argument which is passed to it by placing it within curly braces immediately after the biome brush part.
->Since the biome brush part only has one argument it can be specified without its key present, if a brush part has more than one argument then they must be specified with their keys in the following format `brushPart {key1=value1 key2=value2}`.
 
 ### <a name="command-help"></a>1.3 VoxelHelp command
 *Aliases:* vhelp<br>
