@@ -31,9 +31,9 @@ Hopefully that's enough to get you interested, now lets get started!
 
 Setting up VoxelSniper in Bukkit, Forge, or Sponge is extremely simple.
 
-1 . First you're going to want to download the latest release build from [the Releases page](https://github.com/TVPT/VoxelGunsmith/releases).
+1 . First you're going to want to download the latest build from [the jenkins server.](http://ci.voxelmodpack.com/view/VoxelSniper/job/VoxelSniper/lastSuccessfulBuild/artifact/build/libs/VoxelSniper-7.1.0-SNAPSHOT-all.jar).
 
->Note: At this time there are no promoted releases.
+>**At this time VoxelSniper is still under heavy development, use at your own risk.**
 
 ### For Bukkit
 2 . In the same directory as your server jar locate the `plugins` directory and place your newly downloaded VoxelSniper jar inside. 
