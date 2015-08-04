@@ -53,16 +53,16 @@ This command provides in-game help information on the various brush parts.
 ### <a name="command-mat"></a>1.4 Material command
 *Aliases:* v<br>
 *Permissions:* `voxelsniper.command.material`<br>
-*Usage:* `/material <material>`
+*Usage:* `/material [material]`
 
-This command sets your primary material. Material aliases are applied to the material argument.
+This command sets your primary material. Material aliases are applied to the material argument. If specified by name the default blockstate for that type is used. If you look at a block and type `/v` it will use the blockstate of your targeted block as the material.
 
 ### <a name="command-mask"></a>1.5 MaskMaterial command
 *Aliases:* vr<br>
 *Permissions:* `voxelsniper.command.materialmask`<br>
-*Usage:* `/maskmaterial <material>`
+*Usage:* `/maskmaterial [material]`
 
-This command sets your secondary material (also known as your replace material). Material aliases are applied to the material argument.
+This command sets your secondary material (also known as your replace material). Material aliases are applied to the material argument. If specified by name the blockstate is treated as a wildcard matching any block with a matching type. If you look at a block and type `/vr` it will use the blockstate of your targeted block as the mask material material and will only match blocks with that blockstate.
 
 ### <a name="command-undo"></a>1.6 Undo command
 *Aliases:* u<br>
