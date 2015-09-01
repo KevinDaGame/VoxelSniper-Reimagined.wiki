@@ -99,7 +99,7 @@ This command undoes one or more changes from *another player's* undo queue. If t
 This command will redo one or more previously undone changes. The same limitations of the undo command still apply.
 
 ### <a name="command-redoother"></a>1.9 RedoOther command
-*Permissions:* `voxelsniper.command.vs`<br>
+*Permissions:* `voxelsniper.command.redoother`<br>
 *Usage:* `/redoother <name> [n]`
 
 Similar to the UndoOther command this command will redo the specified player's last n (or 1 if n is not specified) undone changes.
