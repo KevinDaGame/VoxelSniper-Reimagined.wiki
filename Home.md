@@ -39,7 +39,7 @@ Setting up VoxelSniper in Bukkit, Forge, or Sponge is extremely simple.
 2 . In the same directory as your server jar locate the `plugins` directory and place your newly downloaded VoxelSniper jar inside. 
 
 ### For Minecraft Forge or Sponge
-2 . In either your AppData directory (Single Player) or the server base directory (Servers) locate the `mods` directory and place your newly downloaded VoxelSniper jar inside.
+2 . In either your `.minecraft` directory (Single Player) or the server base directory (Servers) locate the `mods` directory and place your newly downloaded VoxelSniper jar inside.
 
 ### For Everyone
 3 . Now start your server or client as normal and you're good to go!
