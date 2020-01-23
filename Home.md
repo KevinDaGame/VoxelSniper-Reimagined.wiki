@@ -55,7 +55,6 @@ The quick notes can be found [here](Quick-Reference), and if you get stuck you c
 
 ***
 # <a name="further"></a>Further Reading
-What, why I can edit this?
 So you've mastered the basics and are looking for a more in depth study of the workings of VoxelSniper, maybe you want to hook another plugin into it or write an entirely new expansion for it. Maybe you're looking for what those node graphs I mentioned earlier are for. Well here are the links for you!
 
 <links here>
