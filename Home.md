@@ -1,3 +1,5 @@
+**WARNING: The Wiki is currently outdated and needs updating**
+
 # Welcome
 Welcome to the documentation for VoxelSniper version 7. VoxelSniper is an extremely powerful long range terrain editing tool aimed primarily at [Minecraft](https://minecraft.net/). It is designed to be flexible and powerful while still quick and easy to use.
 
