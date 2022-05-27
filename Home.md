@@ -19,8 +19,6 @@ With VoxelSniper Version 7 came a total re-write and a whole host of new feature
 
 - New Brushes! And expansions to old brushes!
 - Buffered changes which get applied over a period of time, no more massive lag!
-- [Minecraft Forge](http://www.minecraftforge.net/) support (both single and multiplayer)
-- [Sponge](https://spongepowered.org/) support!
 - A [redo command](Quick-Reference#command-redo)!
 - An alias system, no more typing in massive brush names, just create personalized aliases for everything!
 - Expansion support, want to hook another plugin directly into VoxelSniper?
@@ -31,19 +29,14 @@ Hopefully that's enough to get you interested, now lets get started!
 ***
 # <a name="getstarted"></a>2. Getting started
 
-Setting up VoxelSniper in Bukkit, Forge, or Sponge is extremely simple.
+Setting up VoxelSniper in Bukkit is extremely simple.
 
-1 . First you're going to want to download the latest build from [the jenkins server.](http://ci.voxelmodpack.com/view/VoxelSniper/job/VoxelSniper/lastSuccessfulBuild/artifact/build/libs/VoxelSniper-7.1.0-SNAPSHOT-all.jar).
+1 . First you're going to want to download the latest build from this repository(https://github.com/KevinDaGame/VoxelSniper/tags).
 
 >**At this time VoxelSniper is still under heavy development, use at your own risk.**
 
 ### For Bukkit
 2 . In the same directory as your server jar locate the `plugins` directory and place your newly downloaded VoxelSniper jar inside. 
-
-### For Minecraft Forge or Sponge
-2 . In either your `.minecraft` directory (Single Player) or the server base directory (Servers) locate the `mods` directory and place your newly downloaded VoxelSniper jar inside.
-
-### For Everyone
 3 . Now start your server or client as normal and you're good to go!
 
 ***
