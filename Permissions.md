@@ -10,7 +10,7 @@ These are the permissions voxelsniper uses. By default, a player has none of the
 * voxelsniper.brush.\* - Allows the player access to all brushes. By default a player can use no brushes at all.
 
 ## Brush permissions
-These brushes allow the player to use that specific brush, given that he has the voxelsniper.sniper permission
+These brushes allow the player to use that specific brush, given that they have the voxelsniper.sniper permission. All brush permissions can be given with voxelsniper.brush.*
 * voxelsniper.brush.ball
 * voxelsniper.brush.biome
 * voxelsniper.brush.blendball
