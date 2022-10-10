@@ -1,3 +1,4 @@
+_**This section of the wiki is severely outdated**_
 ### Table of Contents
 
 1. [Commands](#commands)<br>
