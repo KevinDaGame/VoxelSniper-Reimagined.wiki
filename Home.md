@@ -19,6 +19,8 @@ Setting up VoxelSniper Reimagined is easy.
 ### For Spigot
 2 . In the same directory as your server jar locate the `plugins` directory and place your newly downloaded VoxelSniper jar inside. If there is already a VoxelSniper jar in there, make sure to remove it! 
 3 . Now start your server as normal and you're good to go!
+### For Forge
+```W.I.P```
 
 ***
 # <a name="whatsnext"></a>3. Alright I've got it set up, now what?
