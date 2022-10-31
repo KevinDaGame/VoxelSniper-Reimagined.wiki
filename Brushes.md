@@ -13,6 +13,8 @@ commands: bio, biome
 usage: 
 permission: voxelsniper.brush.biome
 ```
+Note: You currently cannot undo biome changes with the undo command
+
 
 # Biome ball brush
 ```yml
@@ -23,7 +25,7 @@ permission: voxelsniper.brush.biomeball
 ```
 ![image](https://user-images.githubusercontent.com/65958288/199070000-5d333454-2c9f-464c-bcfb-48861542fdeb.png)
 
-* You cannot currently undo biomes with the undo command
+* You currently cannot undo biome changes with the undo command
 * Due to internal minecraft logic, biomes don't become perfect spheres
 * If you move a build with for example schematics, the biomes won't move, they will remain behind
 * If a player has Biome blending disabled, it will look strange since there won't be a blending between different coloured leaves
