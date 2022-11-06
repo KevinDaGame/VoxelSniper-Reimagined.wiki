@@ -46,4 +46,4 @@ private void handleEvent(PlayerReplaceMaterialChangedEvent ev) {
 }
 ```
 
-The example code could also be found here: [here](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/c326e4629f1d9fcea9b05b52130e4fc53409837f/VoxelSniperCore/src/main/java/me/lennart99/test/EventManager.java)
+The example code could also be found here: [here](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/438fbdb6a75c8053186545b3263d29ec1be7ad63/VoxelSniperCore/src/main/java/me/lennart99/test/EventManager.java)
