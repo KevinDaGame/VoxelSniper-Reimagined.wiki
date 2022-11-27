@@ -133,6 +133,7 @@ commands: cs, clonestamp
 usage: 
 permission: voxelsniper.brush.clonestamp
 ```
+https://www.youtube.com/watch?v=iVEjunNgo2U
 
 # Comet brush
 ```yml
