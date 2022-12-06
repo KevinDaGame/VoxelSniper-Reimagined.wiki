@@ -451,9 +451,31 @@ permission: voxelsniper.brush.splattervoxel
 ```yml
 name: Spline
 commands: sp, spline
-usage: 
+usage: /b sp <sc|ss|render|clear>
 permission: voxelsniper.brush.spline
 ```
+**sc**: Set control points.  
+**ss:** Set End points.  
+**render:** Render the spline.  
+**clear:** Remove all end and control points.  
+
+For this brush, the gunpowder is used to set points, while the arrow is used to remove them.  
+
+**How to use: **  
+The spline brush renders a curved line according to a bezier curve. See an example of a bezier curve below. While the example below is in 2D, the spline brush works in 3D.
+
+![bezier_curve](https://user-images.githubusercontent.com/65958288/205993962-89c0bf9e-1703-45cf-bfb8-a69f793691e0.png)  
+
+In the image above you can see p0, p1, p2 and p3. In VoxelSniper these points are split up in end points and control points. p0 and p4 correspond to the end points, while p1 and p2 correspond to the control points. If you take the image below you can see that the gold blocks are set as the end points, while the diamond blocks are set to the control points.
+
+![image](https://user-images.githubusercontent.com/65958288/205994962-edfe6919-c199-4dec-bcad-92dcae109f1f.png)
+
+If you run the command /b spline render, then the spline will render like the image below.
+
+![spline](https://user-images.githubusercontent.com/65958288/205995059-eaf2f6f9-0c8b-4f7d-9f08-8e3abbae1d4b.png)
+
+***Be aware:***  
+The order of the points matters! If you swap the control or end points, then the spline will yield unexpected results!
 
 # Tree Snipe brush
 ```yml
