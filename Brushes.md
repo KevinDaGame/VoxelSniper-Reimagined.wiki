@@ -461,7 +461,7 @@ permission: voxelsniper.brush.spline
 
 For this brush, the gunpowder is used to set points, while the arrow is used to remove them.  
 
-**How to use: **  
+**How to use:**  
 The spline brush renders a curved line according to a bezier curve. See an example of a bezier curve below. While the example below is in 2D, the spline brush works in 3D.
 
 ![bezier_curve](https://user-images.githubusercontent.com/65958288/205993962-89c0bf9e-1703-45cf-bfb8-a69f793691e0.png)  
