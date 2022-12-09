@@ -1,3 +1,5 @@
+Credit for brush explanations goes to [SuperMonis](https://www.planetminecraft.com/member/supermonis/) with his awesome [VoxelSniper guide](https://www.planetminecraft.com/blog/how-to-use-voxelsniper-2021/)!
+
 # Ball brush
 ```yml
 name: Ball
@@ -5,6 +7,7 @@ commands: ball, b
 usage: 
 permission: voxelsniper.brush.ball
 ```
+This brush lets you spawn a sphere with the center block being the one you right clicked on.
 
 # Biome brush
 ```yml
@@ -13,8 +16,8 @@ commands: bio, biome
 usage: 
 permission: voxelsniper.brush.biome
 ```
+This brush lets you set the biome of the area you right clicked on. The biome will be spawned in a circle shape, with the size of the radius you chose.
 Note: You currently cannot undo biome changes with the undo command
-
 
 # Biome ball brush
 ```yml
@@ -37,6 +40,7 @@ commands: bb, blendball
 usage: 
 permission: voxelsniper.brush.blendball
 ```
+You can use this tool to blend out any terrain. It will smooth out the area you are right clicking, in the shape of a sphere.
 
 # Blend Disc brush
 ```yml
@@ -45,6 +49,7 @@ commands: bd, blenddisc
 usage: 
 permission: voxelsniper.brush.blenddisc
 ```
+You can use this tool to blend out any terrain. It will smooth out the area you are right clicking, in the shape of a circle (disc).
 
 # Blend Voxel brush
 ```yml
@@ -53,6 +58,7 @@ commands: bv, blendvoxel
 usage: 
 permission: voxelsniper.brush.blendvoxel
 ```
+You can use this tool to blend out any terrain. It will smooth out the area you are right clicking, in the shape of a cube (voxel).
 
 # Blend Voxel Disc brush
 ```yml
@@ -61,6 +67,7 @@ commands: bvd, blendvoxeldisc
 usage: 
 permission: voxelsniper.brush.blendvoxeldisc
 ```
+You can use this tool to blend out any terrain. It will smooth out the area you are right clicking in the shape of a square (voxel, disc).
 
 # Blob brush
 ```yml
@@ -69,6 +76,7 @@ commands: splatblob, blob
 usage: 
 permission: voxelsniper.brush.blob
 ```
+This can be used to spawn a random blob of the block you specified before. The size of the blob will depend on the radius you put.
 
 # Block Reset Brush brush
 ```yml
@@ -93,6 +101,7 @@ commands: ca, canyon
 usage: 
 permission: voxelsniper.brush.canyon
 ```
+This will create a huge air space in the shape of a cuboid in the ground. At the bottom of the canyon it will have one layer of grass, one layer of dirt underneath and then 8 layers of stone underneath that, followed by a layer of bedrock.
 
 # Canyon Selection brush
 ```yml
@@ -101,6 +110,7 @@ commands: cas, canyonselection
 usage: 
 permission: voxelsniper.brush.canyonselection
 ```
+By left clicking one block and left clicking another block, you can create a canyon within that area you selected. No radius is needed for this brush type.
 
 # Checker Voxel Disc brush
 ```yml
@@ -109,6 +119,7 @@ commands: cvd, checkervoxeldisc
 usage: 
 permission: voxelsniper.brush.checkervoxeldisc
 ```
+This will spawn a checkered pattern on the level you clicked on, with the center point being where you clicked. The block you chose will be the one spawning, the other block involved with the pattern will be the one that was already there, where you spawned the pattern.
 
 # Chunk Generator 40k brush
 ```yml
@@ -117,6 +128,7 @@ commands: rc, regeneratechunk
 usage: 
 permission: voxelsniper.brush.regeneratechunk
 ```
+This brush regenerates a chunk to it's state when the world first loaded. This state may have cut of trees or structures
 
 # Clean Snow brush
 ```yml
@@ -125,6 +137,7 @@ commands: cleansnow, cls
 usage: 
 permission: voxelsniper.brush.cleansnow
 ```
+This will clean up any mess of snow you’ve made. It won’t affect your snow unless you have used the snow decoration block to stack up many times.
 
 # Clone brush
 ```yml
@@ -158,6 +171,7 @@ commands: cylinder, c
 usage: 
 permission: voxelsniper.brush.cylinder
 ```
+This will spawn a cylinder with the center point being where you clicked.
 
 # Disc brush
 ```yml
@@ -166,6 +180,7 @@ commands: d, disc
 usage: 
 permission: voxelsniper.brush.disc
 ```
+This will spawn a horizontal circle. The center point will be where you clicked to spawn the disc, and it will be spawned on the same level that you clicked.
 
 # Disc Face brush
 ```yml
@@ -174,6 +189,7 @@ commands: df, discface
 usage: 
 permission: voxelsniper.brush.discface
 ```
+This will also spawn a circle, however whether or not it is vertical or horizontal will depend where you are facing. If you are facing straight your disc will spawn vertical, and if you are facing down/up your circle will be horizontal.
 
 # Dome brush
 ```yml
@@ -190,6 +206,7 @@ commands: drain
 usage: 
 permission: voxelsniper.brush.drain
 ```
+This will allow you to drain water in a brush. It will only drain the amount of water that is within your chosen radius. You can use /b drain d to only drain one layer of water - the ‘d’ stands for ‘disc’. To disable that option you can type the command again.
 
 # Ellipse brush
 ```yml
@@ -230,6 +247,7 @@ commands: eraser, erase
 usage: 
 permission: voxelsniper.brush.eraser
 ```
+This will remove anything within the radius at the point you click. If you did this by mistake, you can use /undo to undo any changes you made. This is done in the shape of a cube.
 
 # Erode brush
 ```yml
@@ -246,6 +264,7 @@ commands: extrude, ex
 usage: 
 permission: voxelsniper.brush.extrude
 ```
+This command lets you push (arrow tool) or pull (gunpowder tool) anything in a cylinder shape. To set the height of what copies you must use /vh (height) and your radius is set using /b (radius). To set the block that you want to be pushed or pulled, use /vl (block).
 
 # Fill Down brush
 ```yml
@@ -254,6 +273,7 @@ commands: fd, filldown
 usage: 
 permission: voxelsniper.brush.filldown
 ```
+This will create a circle that has been copied all the down to the next surface below. The circle will be the size of the radius you specified and it’ll be created with the block you chose.
 
 # FlatOcean brush
 ```yml
@@ -302,6 +322,7 @@ commands: l, line
 usage: 
 permission: voxelsniper.brush.line
 ```
+This will spawn a line. You use the arrow to set the first point, and then the gun powder to set your second point. It will not tell you that you have set your second point, but rather just spawn the line. No radius is needed for this brush but you will need to specify a block for the line to be made out of.
 
 # Move brush
 ```yml
@@ -310,6 +331,8 @@ commands: mv, move
 usage: 
 permission: voxelsniper.brush.move
 ```
+This will allow you to move a selected area by a certain amount of blocks. You must use the arrow to set your first position and your gunpowder to set your second position, the area within that will be what you are moving. The x coordinate is how many blocks you will move the area east, the y coordinate is how many blocks you want to move it up, and the z coordinate is how many blocks you want to move it south. To move something in the opposite direction, use a minus number.
+
 
 # OCEANATOR 5000(tm) brush
 ```yml
@@ -326,6 +349,7 @@ commands: over, overlay
 usage: 
 permission: voxelsniper.brush.overlay
 ```
+You can use the gunpowder to spawn cylinder shapes on top of a layer. They will spawn in the specified blocks and within the radius.
 
 # Painting brush
 ```yml
@@ -334,6 +358,15 @@ commands: painting
 usage: 
 permission: voxelsniper.brush.painting
 ```
+
+# Pull brush
+```yml
+name: Pull
+commands: pull
+usage: 
+permission: voxelsniper.brush.pull
+```
+You can use this command to pull anything up within a certain radius and to a certain height. To choose the radius you use /b (radius) and to set the brush height (how high you pull it to) use /vh (height).
 
 # Ring brush
 ```yml
@@ -350,6 +383,7 @@ commands: r, ruler
 usage: 
 permission: voxelsniper.brush.ruler
 ```
+By using your arrow to set your first point and then the gun powder to set your second, you are able to see the distance between your first and second positions.
 
 # Scanner brush
 ```yml
@@ -366,6 +400,7 @@ commands: set
 usage: 
 permission: voxelsniper.brush.set
 ```
+This command requires you to specify a block using the /v (block) command. You can use the arrow to set your first point and the gunpowder to set your second, then the area within those points will be set to the block you chose.
 
 # Shell Ball brush
 ```yml
@@ -374,6 +409,7 @@ commands: shb, shellball
 usage: 
 permission: voxelsniper.brush.shellball
 ```
+This will spawn a sphere with the radius and block you specified.
 
 # Shell Set brush
 ```yml
@@ -390,6 +426,7 @@ commands: shv, shellvoxel
 usage: 
 permission: voxelsniper.brush.shellvoxel
 ```
+This will spawn a chunk of the block you specified and within the radius you specified.
 
 # Sign Overwrite Brush brush
 ```yml
@@ -406,14 +443,8 @@ commands: s, snipe
 usage: 
 permission: voxelsniper.brush.snipe
 ```
+Using the arrow will let you spawn a block at the point where you clicked, on the same level you clicked on. If you use the gunpowder it will spawn the block one layer above where you clicked.
 
-# Soft Selection brush
-```yml
-name: Soft Selection
-commands: pull
-usage: 
-permission: voxelsniper.brush.pull
-```
 
 # Splatter Ball brush
 ```yml
@@ -422,6 +453,8 @@ commands: splatball, sb
 usage: 
 permission: voxelsniper.brush.splatterball
 ```
+This will create a ball of the block you chose and air, meaning the blocks are randomly put around the ball. The ball will be the size of the radius.
+
 
 # Splatter Disc brush
 ```yml
@@ -430,6 +463,8 @@ commands: svd, splatvoxeldisc, sd, splatdisc
 usage: 
 permission: voxelsniper.brush.splatterdisc
 ```
+This will create a disc of the block you chose and air, meaning the blocks are randomly put around the disc. The disc will be the size of the radius.
+
 
 # Splatter Overlay brush
 ```yml
@@ -438,6 +473,7 @@ commands: splatteroverlay, sover
 usage: 
 permission: voxelsniper.brush.splatteroverlay
 ```
+This works the same way as the /b overlay command, however the blocks are placed randomly within the radius you set rather than in a perfect shape.
 
 # Splatter Voxel brush
 ```yml
