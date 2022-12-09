@@ -1,4 +1,4 @@
-Credit for brush explanations goes to [SuperMonis](https://www.planetminecraft.com/member/supermonis/) with his awesome [VoxelSniper guide](https://www.planetminecraft.com/blog/how-to-use-voxelsniper-2021/)!
+Credit for most brush explanations goes to [SuperMonis](https://www.planetminecraft.com/member/supermonis/) with his awesome [VoxelSniper guide](https://www.planetminecraft.com/blog/how-to-use-voxelsniper-2021/)!
 
 # Ball brush
 ```yml
