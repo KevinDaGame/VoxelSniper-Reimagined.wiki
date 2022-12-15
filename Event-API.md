@@ -59,9 +59,6 @@ getPositions()
 getStatus()
 ```
 
-## Cancelling events
-Most events can be cancelled using the setCancelled method. The remaining listeners will not get the event if this is the case
-
 # Listening for Events
 In order to listen for events, we need to register a listener on the _HandlerList _of the event:
 ```java
@@ -90,6 +87,8 @@ private void handleEvent(PlayerReplaceMaterialChangedEvent ev) {
 
 The example code could also be found here: [here](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/438fbdb6a75c8053186545b3263d29ec1be7ad63/VoxelSniperCore/src/main/java/me/lennart99/test/EventManager.java)
 
+## Cancelling events
+Most events can be cancelled using the setCancelled method. The remaining listeners will not get the event if this is the case.
 
 # Creating Events
 In order to create an event, you should create a new class that extends ```com.github.kevindagame.voxelsniper.events.Event``` or any of it's subclasses. <br>
