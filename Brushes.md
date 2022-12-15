@@ -224,7 +224,7 @@ usage:
 permission: voxelsniper.brush.entity
 ```
 
-# Entity Removal Brush brush
+# Entity Removal Brush
 ```yml
 name: Entity Removal Brush
 commands: er, entityremoval
