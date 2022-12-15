@@ -122,15 +122,6 @@ permission: voxelsniper.brush.checkervoxeldisc
 ```
 This will spawn a checkered pattern on the level you clicked on, with the center point being where you clicked. The block you chose will be the one spawning, the other block involved with the pattern will be the one that was already there, where you spawned the pattern.
 
-# Chunk Generator 40k brush
-```yml
-name: Chunk Generator 40k
-commands: rc, regeneratechunk
-usage: 
-permission: voxelsniper.brush.regeneratechunk
-```
-This brush regenerates a chunk to it's state when the world first loaded. This state may have cut of trees or structures
-
 # Clean Snow brush
 ```yml
 name: Clean Snow
@@ -368,6 +359,16 @@ usage:
 permission: voxelsniper.brush.pull
 ```
 You can use this command to pull anything up within a certain radius and to a certain height. To choose the radius you use /b (radius) and to set the brush height (how high you pull it to) use /vh (height).
+
+# Regenerate Chunk brush
+```yml
+name: Chunk Generator 40k
+commands: rc, regeneratechunk
+usage: 
+permission: voxelsniper.brush.regeneratechunk
+```
+This brush regenerates a chunk to it's state when the world first loaded. This state may have cut of trees or structures
+
 
 # Ring brush
 ```yml
