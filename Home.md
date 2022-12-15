@@ -10,7 +10,7 @@ Welcome to the documentation for VoxelSniper reimagined. VoxelSniper is a powerf
 &nbsp;&nbsp;&nbsp;&nbsp;2.2 [Quick Reference](#quick)<br>
 3 [Further Reading](#further)
 
-# <a name="getstarted"></a>2. Getting started
+# <a name="getstarted"></a>Getting started
 
 Setting up VoxelSniper Reimagined is easy.
 
