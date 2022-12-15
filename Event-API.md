@@ -59,6 +59,9 @@ getPositions()
 getStatus()
 ```
 
+## Cancelling events
+Most events can be cancelled using the setCancelled method. The remaining listeners will not get the event if this is the case
+
 # Listening for Events
 In order to listen for events, we need to register a listener on the _HandlerList _of the event:
 ```java
