@@ -326,7 +326,7 @@ permission: voxelsniper.brush.move
 This will allow you to move a selected area by a certain amount of blocks. You must use the arrow to set your first position and your gunpowder to set your second position, the area within that will be what you are moving. The x coordinate is how many blocks you will move the area east, the y coordinate is how many blocks you want to move it up, and the z coordinate is how many blocks you want to move it south. To move something in the opposite direction, use a minus number.
 
 
-# OCEANATOR 5000(tm) brush
+# ocean brush
 ```yml
 name: OCEANATOR 5000(tm)
 commands: ocean, o
