@@ -1,4 +1,4 @@
-**WARNING: The Wiki is currently outdated and needs updating**
+**WARNING: The Wiki is currently under development. Information on the wiki may be wrong and/or outdated**
 
 # Welcome
 Welcome to the documentation for VoxelSniper reimagined. VoxelSniper is a powerful long range terrain editing tool aimed at Terraformers, builders and others alike. It is designed to be flexible and powerful while still quick and easy to use.
