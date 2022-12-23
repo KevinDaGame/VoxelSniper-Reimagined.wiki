@@ -9,4 +9,4 @@ VoxelSniperCore is modeled after Spigot. Most methods from spigot are available.
 ![class diagram](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/master/diagrams/VoxelSniperAbstractionClassDiagram.drawio.svg)
 
 ## Brush logic
-![Brush Logic diagram](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/master/diagrams/[diagrams/Brush flow Diagram.drawio.svg](https://github.com/KevinDaGame/VoxelSniper-Reimagined/pull/94/files#diff-d7bb8043db430c79caca06708c5c73f26bc3424e782d9a7aa17b1d781b64ce7f)
+![Brush Logic diagram](https://github.com/KevinDaGame/VoxelSniper-Reimagined/blob/master/diagrams/Brush flow Diagram.drawio.svg)
