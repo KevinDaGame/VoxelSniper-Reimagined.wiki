@@ -6,3 +6,4 @@
 [permissions](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/permissions)  
 
 # Developer documentation
+### [Event API](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Event-API)
