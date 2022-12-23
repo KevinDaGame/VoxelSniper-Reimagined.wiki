@@ -55,9 +55,10 @@ This event is called whenever a player uses their brush (for example using the a
 ### available methods: 
 ```java 
 getBrush()
-getPositions()
+getOperations()
 getStatus()
 ```
+The playerSnipeEvent contains a list of operations that can be checked in the event.
 
 # Listening for Events
 In order to listen for events, we need to register a listener on the _HandlerList _of the event:
