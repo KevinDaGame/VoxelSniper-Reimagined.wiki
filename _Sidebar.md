@@ -4,7 +4,10 @@
 # More information
 ### [Brushes](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/brushes)  
 ### [Commands](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/commands)  
-### [permissions](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/permissions)  
+### [permissions](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/permissions)
+# Integrations
+### [WorldGuard](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/WorldGuard-Integration)
+### [PlotSquared](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/PlotSquared-Integration)
 
 # Developer documentation
 ### [Integrating](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Integrating-with-VoxelSniper-Reimagined)
