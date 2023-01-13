@@ -19,6 +19,7 @@ Setting up VoxelSniper Reimagined is easy.
 3 . Now start your server as normal and you're good to go!
 ### For Forge
 ```W.I.P```
+Currently not supported
 
 ***
 # <a name="whatsnext"></a>Alright I've got it set up, now what?
