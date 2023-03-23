@@ -6,6 +6,7 @@
 ### [Commands](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/commands)  
 ### [permissions](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/permissions)
 # Integrations
+### [Update checker](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Update-checker)
 ### [WorldGuard](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/WorldGuard-Integration)
 ### [PlotSquared](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/PlotSquared-Integration)
 
