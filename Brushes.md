@@ -282,6 +282,7 @@ commands: gt, generatetree
 usage: 
 permission: voxelsniper.brush.generatetree
 ```
+As of version 8.6.0 it is possible to set leaves and wood block to *any* block, not just leaves and woods
 
 # Jagged Line brush
 ```yml
