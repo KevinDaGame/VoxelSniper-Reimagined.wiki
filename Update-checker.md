@@ -1,6 +1,6 @@
 ## VoxelSniper Reimagined Update Checker
 
-Starting from version 8.6.0, VoxelSniper Reimagined includes an update checker that alerts players with the proper permissions when new plugin updates are available.
+Starting from version 8.6.0, VoxelSniper Reimagined includes an update checker that alerts players with operator permissions when new plugin updates are available.
 
 By default, the update checker is enabled. To disable it, you need to find the `config.yml` file and locate the following line:
 
