@@ -4,6 +4,7 @@
 # More information
 ### [Brushes](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/brushes)  
 ### [Commands](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/commands)  
+### [Configuration](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Configuration)  
 ### [permissions](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/permissions)
 # Integrations
 ### [Update checker](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Update-checker)
