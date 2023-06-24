@@ -24,4 +24,6 @@ Currently not supported
 ***
 # <a name="whatsnext"></a>Alright I've got it set up, now what?
 Now that you're all set up you're going to need to learn how to use the tool. To aid with this there are two paths that you can take. For people looking for a more guided path there are a series of tutorials that you can follow to guide you through all the basics. For the people who want to cut to the chase, maybe you're already familiar with a past version of VoxelSniper there is a simple Brush Documentation page with all the details in short notes.
+[Grian voxelsniper tutorial](https://github.com/KevinDaGame/VoxelSniper-Reimagined/wiki/Getting-started)
+
 
