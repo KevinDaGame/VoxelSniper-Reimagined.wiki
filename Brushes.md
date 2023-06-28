@@ -405,6 +405,26 @@ permission: voxelsniper.brush.set
 ```
 This command requires you to specify a block using the /v (block) command. You can use the arrow to set your first point and the gunpowder to set your second, then the area within those points will be set to the block you chose.
 
+# Schematic brush
+```yml
+name: Schematic
+commands: schem, schematic, stencil
+permission: voxelsniper.brush.schematic
+```
+
+As the name says, the schematic brush is used to paste schematics. This brush has some distinct advantages over say worldedit. Firstly, the brush is able to randomly select a schematic if they're placed in a folder. Secondly, schematics can be randomly rotated. Combined, this functionality can be leveraged to create forest and more effectively
+
+In order to use this brush, you must have at least one schematic in the schematics folder. On spigot or related platforms, you can find this folder at `./plugins/VoxelSniper/schematics`. On forge, you can find this in your game folder. You can navigate to `./config/VoxelSniper/schematics`. The schematics must have a .schem extension. For now, these can only be made by using an external tool like WorldEdit. We are looking into adding this functionality to voxelsniper itself.
+
+## Parameters
+The following parameters can be used with the SchematicBrush:
+
+* schem <schematicName>: Loads the specified schematic for pasting.
+* rotate < degrees>: Sets the rotation mode for the paste operation. Valid values for <degrees> are 0, 90, 180, 270, and random.
+* flip <axis>: Sets the flip mode for the paste operation. Valid values for <axis> are X, Y, Z, and NONE.
+* mode <pasteMode>: Sets the paste mode. Valid values for <pasteMode> are FILL, FULL, and REPLACE.
+* list: Lists all available schematics that can be loaded.
+
 # Shell Ball brush
 ```yml
 name: Shell Ball
