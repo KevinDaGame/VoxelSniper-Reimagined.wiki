@@ -1,5 +1,5 @@
 Credit for most brush explanations goes to [SuperMonis](https://www.planetminecraft.com/member/supermonis/) with his awesome [VoxelSniper guide](https://www.planetminecraft.com/blog/how-to-use-voxelsniper-2021/)!
-https://web.archive.org/web/20140323101907/http://www.voxelwiki.com/minecraft/Voxelsniper#Shell_Brushes
+For more information: see the original documentation: https://web.archive.org/web/20140323101907/http://www.voxelwiki.com/minecraft/Voxelsniper#Shell_Brushes
 
 # Ball brush
 ```yml
@@ -419,11 +419,24 @@ In order to use this brush, you must have at least one schematic in the schemati
 ## Parameters
 The following parameters can be used with the SchematicBrush:
 
-* schem <schematicName>: Loads the specified schematic for pasting.
-* rotate < degrees>: Sets the rotation mode for the paste operation. Valid values for <degrees> are 0, 90, 180, 270, and random.
-* flip <axis>: Sets the flip mode for the paste operation. Valid values for <axis> are X, Y, Z, and NONE.
+* schem <schematicName>: Loads the specified schematic(s) for pasting.
+* rotate < degrees>: Sets the rotation mode for the paste operation. Valid values for <degrees> are 0, 90, 180, 270, and random. Random will pick a random angle from the options, and will rotate the schematic differently each time you paste it.
+* flip <axis>: Sets the flip mode for the paste operation. Valid values for <axis> are x,y, z, and none. If you set this, the schematic will be flipped on that axis
 * mode <pasteMode>: Sets the paste mode. Valid values for <pasteMode> are FILL, FULL, and REPLACE.
 * list: Lists all available schematics that can be loaded.
+
+### Schematics
+when loading schematics, there are three cases. The first is, that the name you enter will correspond with a file named `<input>.schem` where input is the name you entered. In this case, that schematic is loaded.  
+ The second case is that the name you entered will correspond with a folder with that name. In this case, all schematics in the folder are loaded, and one is picked randomly on each paste.  
+The final case is that your input matches neither. In this case no schematic will be loaded.
+
+### Paste modes
+The valid paste modes are fill, full and replace. 
+
+* Full: Full is the default mode. It will replace all blocks in the schematic with the block recorded in the schematic. Note: this means that stone would be replaced by air.  
+* Fill: Fill will only replace air blocks. So any blocks that are not air that exist before applying the schematic, will not be altered.
+* Replace: Replace is the opposite of fill. Replace will replace any non air blocks. Air blocks alone will not be altered
+
 
 # Shell Ball brush
 ```yml
