@@ -138,6 +138,14 @@ commands: cs, clonestamp
 usage: 
 permission: voxelsniper.brush.clonestamp
 ```
+Clone a region using the _powder_ tool. Paste the cloned blocks using the _arrow_ tool.
+The cloned region is a cylinder, centered around the target block in X/Z and starting at the target block in Y.
+<br/>The height can be set using ```/vh <height>```, the radius using ```/b <size>```. The region can be translated up/down using ```/vc <count>```.
+<br/>Modes:
+* Default: Replace all blocks (also replacing non-air blocks with air)
+* Fill: Replace only air blocks
+* No-air: Replace all blocks, except if the replacement-material is air.
+
 https://www.youtube.com/watch?v=iVEjunNgo2U
 
 # Comet brush
